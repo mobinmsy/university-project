@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+    <html lang="fa" dir="rtl">
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>انجمن علمی - واحد الکترونیک</title>
+        <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/styles.css" />
+      </head>
+      <body class="theme-light">
+        <header class="site-header" id="site-header">
+          <div class="container header-inner">
+            <a class="brand" href="#home">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#0d6efd"/>
+                    <stop offset="1" stop-color="#7c3aed"/>
+                  </linearGradient>
+                </defs>
+                <rect width="24" height="24" rx="6" fill="url(#g1)"></rect>
+                <path d="M7 12h10M7 8h10M7 16h6" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="brand-text">
+                انجمن علمی<br />
+                واحد الکترونیک
+              </span>
+            </a>
+
+            <div class="header-actions">
+              <div class="search-wrap">
+                <input id="global-search" class="search-input" type="search" placeholder="جستجو در رویدادها، خبرها و پروژه‌ها..." />
+                <button id="search-clear" class="icon-btn" aria-label="پاک کردن جستجو">✕</button>
+              </div>
+
+              <button id="dark-toggle" class="icon-btn" aria-label="تغییر تم">🌓</button>
+              <button id="nav-toggle" class="nav-toggle" aria-label="نمایش منو">☰</button>
+            </div>
+
+            <nav id="main-nav" class="main-nav" aria-label="منوی اصلی">
+              <a href="#home" class="nav-link">خانه</a>
+              <a href="#about" class="nav-link">درباره ما</a>
+              <a href="#news" class="nav-link">خبرها</a>
+              <a href="#projects" class="nav-link">پروژه‌ها</a>
+              <a href="#events" class="nav-link">رویدادها</a>
+              <a href="#team" class="nav-link">اعضا</a>
+              <a href="#resources" class="nav-link">منابع</a>
+              <a href="#contact" class="nav-link">تماس</a>
+            </nav>
+          </div>
+        </header>
+
+        <main>
+          <section id="home" class="hero">
+            <div class="container hero-inner">
+              <div class="hero-grid">
+                <div class="hero-content">
+                  <h1 class="display-title">انجمن علمی واحد الکترونیک</h1>
+                  <p class="lead">فضایی برای رشد مهارتی و علمی دانشجویان الکترونیک؛ کارگاه، همایش، پروژه‌های تیمی و شبکه‌سازی.</p>
+                  <div class="hero-ctas">
+                    <a class="btn btn-primary" href="#events">شرکت در رویدادها</a>
+                    <a class="btn btn-outline" href="#membership">عضویت و همکاری</a>
+                  </div>
+
+                  <ul class="highlights">
+                    <li class="chip">کارگاه‌های عملی</li>
+                    <li class="chip">حمایت از پروژه‌های دانشجویی</li>
+                    <li class="chip">دسترسی به منابع آموزشی</li>
+                  </ul>
+                </div>
+
+                <aside class="hero-card card surface">
+                  <div class="stats">
+                    <div>
+                      <div class="num" id="stat-events">0</div>
+                      <div class="lbl">رویدادها</div>
+                    </div>
+                    <div>
+                      <div class="num" id="stat-members">0</div>
+                      <div class="lbl">اعضا</div>
+                    </div>
+                    <div>
+                      <div class="num" id="stat-projects">0</div>
+                      <div class="lbl">پروژه‌ها</div>
+                    </div>
+                  </div>
+
+                  <div class="upcoming">
+                    <h4>رویداد پیش‌رو</h4>
+                    <div id="upcoming-event" class="upcoming-item">— رویدادی ثبت نشده است</div>
+                    <a href="#events" class="link">مشاهده همه رویدادها →</a>
+                  </div>
+                </aside>
+              </div>
+            </div>
+
+            <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,40 C200,100 400,0 720,40 C1040,80 1240,10 1440,40 L1440 80 L0 80 Z" fill="var(--surface)"/>
+            </svg>
+          </section>
+
+          <!-- بقیه بخش‌ها بدون تغییر ساختاری عمده هستند -->
+          <section id="about" class="section">
+            <div class="container">
+              <h2>درباره ما</h2>
+              <p class="muted">انجمن علمی واحد الکترونیک مجموعه‌ای از دانشجویان و اساتید است که برای ارتقای سطح علمی، برگزاری دوره‌ها، پروژه‌های تحقیقاتی و ایجاد فرصت‌های شغلی و کارآموزی فعالیت می‌کند.</p>
+
+              <div class="features-grid">
+                <div class="feature-card card surface">
+                  <h3>ماموریت</h3>
+                  <p>ایجاد بستری برای رشد مهارت‌های عملی، تسهیل دسترسی به منابع و برقراری ارتباط میان اعضا و صنعت.</p>
+                </div>
+
+                <div class="feature-card card surface">
+                  <h3>چشم‌انداز</h3>
+                  <p>تبدیل شدن به مرکز اشتراک دانش و توسعه پروژه‌های نوآورانه در حوزه الکترونیک و فناوری‌های مرتبط.</p>
+                </div>
+
+                <div class="feature-card card surface">
+                  <h3>ارزش‌ها</h3>
+                  <p>همکاری، نوآوری، کیفیت آموزشی و احترام به نظرات همه اعضا.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="news" class="section">
+            <div class="container">
+              <div class="section-header">
+                <h2>خبرها</h2>
+                <div>
+                  <button id="add-news-btn" class="btn small">افزودن خبر</button>
+                </div>
+              </div>
+
+              <div id="news-list" class="cards-grid"></div>
+
+              <form id="news-form" class="modal hidden" aria-hidden="true">
+                <div class="modal-content surface">
+                  <h3>افزودن خبر</h3>
+                  <label>عنوان
+                    <input name="title" required />
+                  </label>
+                  <label>تاریخ
+                    <input name="date" type="date" required />
+                  </label>
+                  <label>متن کوتاه
+                    <textarea name="summary" rows="3"></textarea>
+                  </label>
+                  <label>متن کامل
+                    <textarea name="content" rows="6"></textarea>
+                  </label>
+                  <div class="modal-actions">
+                    <button type="submit" class="btn">ذخیره</button>
+                    <button type="button" id="close-news-form" class="btn btn-outline">انصراف</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="projects" class="section">
+            <div class="container">
+              <div class="section-header">
+                <h2>پروژه‌ها</h2>
+                <button id="add-project-btn" class="btn small">ثبت پروژه</button>
+              </div>
+
+              <div id="projects-list" class="cards-grid"></div>
+
+              <form id="project-form" class="modal hidden" aria-hidden="true">
+                <div class="modal-content surface">
+                  <h3>ثبت پروژه</h3>
+                  <label>عنوان
+                    <input name="title" required />
+                  </label>
+                  <label>اعضا تیم (با کاما جدا کنید)
+                    <input name="team" placeholder="مثال: علی، مهسا، رضا" />
+                  </label>
+                  <label>خلاصه
+                    <textarea name="summary" rows="3"></textarea>
+                  </label>
+                  <div class="modal-actions">
+                    <button type="submit" class="btn">ثبت</button>
+                    <button type="button" id="close-project-form" class="btn btn-outline">انصراف</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="events" class="section">
+            <div class="container">
+              <div class="section-header">
+                <h2>رویدادها</h2>
+                <button id="add-event-btn" class="btn small">افزودن رویداد</button>
+              </div>
+
+              <div id="events-list" class="cards-grid"></div>
+
+              <form id="event-form" class="modal hidden" aria-hidden="true">
+                <div class="modal-content surface">
+                  <h3>افزودن رویداد جدید</h3>
+                  <label>عنوان
+                    <input name="title" required />
+                  </label>
+                  <label>تاریخ
+                    <input name="date" type="date" required />
+                  </label>
+                  <label>مکان
+                    <input name="place" placeholder="مثال: آزمایشگاه مرکزی" />
+                  </label>
+                  <label>توضیحات
+                    <textarea name="desc" rows="4"></textarea>
+                  </label>
+                  <div class="modal-actions">
+                    <button type="submit" class="btn">ذخیره</button>
+                    <button type="button" id="close-event-form" class="btn btn-outline">انصراف</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="team" class="section">
+            <div class="container">
+              <div class="section-header">
+                <h2>اعضا و تیم</h2>
+                <button id="add-member-btn" class="btn small">ثبت عضو</button>
+              </div>
+
+              <div id="members-list" class="cards-grid"></div>
+
+              <form id="member-form" class="modal hidden" aria-hidden="true">
+                <div class="modal-content surface">
+                  <h3>ثبت عضو</h3>
+                  <label>نام و نام خانوادگی
+                    <input name="name" required />
+                  </label>
+                  <label>رشته / مقطع
+                    <input name="role" placeholder="مثال: مهندسی برق - کارشناسی" />
+                  </label>
+                  <label>توضیحات
+                    <textarea name="bio" rows="3"></textarea>
+                  </label>
+                  <div class="modal-actions">
+                    <button type="submit" class="btn">ثبت</button>
+                    <button type="button" id="close-member-form" class="btn btn-outline">انصراف</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="resources" class="section">
+            <div class="container">
+              <div class="section-header">
+                <h2>منابع آموزشی</h2>
+                <button id="add-resource-btn" class="btn small">افزودن منبع</button>
+              </div>
+
+              <div id="resources-list" class="cards-grid"></div>
+
+              <form id="resource-form" class="modal hidden" aria-hidden="true">
+                <div class="modal-content surface">
+                  <h3>افزودن منبع</h3>
+                  <label>عنوان
+                    <input name="title" required />
+                  </label>
+                  <label>نوع
+                    <input name="type" placeholder="مثال: مقاله، فیلم، جزوه" />
+                  </label>
+                  <label>لینک / توضیح
+                    <input name="link" placeholder="آدرس وب یا توضیح کوتاه" />
+                  </label>
+                  <div class="modal-actions">
+                    <button type="submit" class="btn">افزودن</button>
+                    <button type="button" id="close-resource-form" class="btn btn-outline">انصراف</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="gallery" class="section">
+            <div class="container">
+              <div class="section-header">
+                <h2>گالری</h2>
+                <div>
+                  <button id="add-image-btn" class="btn small">افزودن تصویر</button>
+                </div>
+              </div>
+
+              <div id="gallery-list" class="gallery-grid"></div>
+
+              <form id="image-form" class="modal hidden" aria-hidden="true">
+                <div class="modal-content surface">
+                  <h3>افزودن تصویر (آدرس)</h3>
+                  <label>عنوان
+                    <input name="title" />
+                  </label>
+                  <label>آدرس تصویر
+                    <input name="url" placeholder="https://example.com/image.jpg" />
+                  </label>
+                  <div class="modal-actions">
+                    <button type="submit" class="btn">افزودن</button>
+                    <button type="button" id="close-image-form" class="btn btn-outline">انصراف</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="contact" class="section section-contact">
+            <div class="container">
+              <h2>تماس با ما</h2>
+              <p class="muted">برای همکاری، پیشنهاد رویداد یا حمایت مالی با ما در تماس باشید.</p>
+
+              <form id="contact-form" class="contact-form card surface">
+                <label>نام و نام خانوادگی
+                  <input name="name" required />
+                </label>
+                <label>ایمیل
+                  <input name="email" type="email" />
+                </label>
+                <label>موضوع
+                  <input name="subject" />
+                </label>
+                <label>پیام
+                  <textarea name="message" rows="5" required></textarea>
+                </label>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">ارسال پیام</button>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section id="membership" class="section small-section">
+            <div class="container">
+              <div class="membership-card card surface">
+                <h3>چگونه عضو شویم؟</h3>
+                <ol>
+                  <li>پر کردن فرم عضویت در بخش اعضا</li>
+                  <li>شرکت در جلسه آشنایی و انتخاب تیم</li>
+                  <li>دریافت دسترسی به منابع و کارگاه‌ها</li>
+                </ol>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="site-footer">
+          <div class="container footer-inner">
+            <div class="footer-left">
+              <p class="footer-title">© انجمن علمی واحد الکترونیک — دانشگاه آزاد اسلامی</p>
+              <p class="footer-sub muted">ایمیل: iaue-electronics@example.com</p>
+            </div>
+            <div class="socials">
+              <a class="link footer-link" href="#" aria-label="کانال تلگرام">تلگرام</a>
+              <a class="link footer-link" href="#" aria-label="اینستاگرام">اینستاگرام</a>
+              <a class="link footer-link" href="#" aria-label="صفحه گیت‌هاب">GitHub</a>
+            </div>
+          </div>
+        </footer>
+
+        <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+        <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+          <button id="lightbox-close" class="lightbox-close" aria-label="بستن">✕</button>
+          <div class="lightbox-content" id="lightbox-content"></div>
+        </div>
+
+        <script type="module" src="js/app.js"></script>
+      </body>
+    </html>
